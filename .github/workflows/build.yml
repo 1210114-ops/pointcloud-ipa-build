@@ -2,7 +2,7 @@ name: Build unsigned IPA
 on: [workflow_dispatch, push]
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
       - name: Clone source
         run: git clone --depth 1 https://github.com/isakdiaz/arkit-scenedepth-pointcloud.git src
